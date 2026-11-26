@@ -48,7 +48,7 @@ Clone the repository:
 
 ```bash
 git clone <repository-url>
-cd game-of-life
+cd Conway-Game-Of-Life
 ```
 
 Compile the project:
